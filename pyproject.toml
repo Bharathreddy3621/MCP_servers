@@ -1,0 +1,22 @@
+[project]
+name = "mcp-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Bharathreddy3621" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "fastmcp[apps]>=4.2.11",
+    "node>=2.2.0",
+    "npm>=0.1.1",
+    "npx>=0.1.8",
+]
+
+[project.scripts]
+mcp-practice = "mcp_practice:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
